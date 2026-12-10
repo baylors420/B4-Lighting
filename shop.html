@@ -1,0 +1,413 @@
+<!-- baylors.html -->
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta content="MQBYhmDHbTiFxvqggYpIqmD1kKzhtsRpkjdSBH1J-sA" name="google-site-verification"/>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Shop | B4 Lighting</title>
+<meta name="description" content="B4 Lighting creates one-of-a-kind industrial lamps from vintage and repurposed materials. Local sales and free delivery in the Tri-Cities, Washington. Find select lamps at Ragtime Antiques in downtown Richland.">
+
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { background: #0d0a07; color: #dccb98; padding: 0; }
+
+  .card-wrapper { width: 100%; max-width: 600px; margin: 0 auto; position: relative; }
+  .card-image { width: 100%; display: block; }
+  .hotspots { position: absolute; inset: 0; }
+  a.hotspot { position: absolute; display: block; border-radius: 6px; cursor: pointer; transition: background 0.2s; }
+  a.hotspot:hover { background: rgba(184,134,11,0.12); outline: 1px solid rgba(184,134,11,0.3); }
+  .hs-phone { top: 54%; left: 14%; width: 30%; height: 8%; }
+  .hs-email { top: 63%; left: 14%; width: 32%; height: 8%; }
+  .hs-address { top: 72%; left: 14%; width: 32%; height: 11%; }
+  .hs-website { top: 84%; left: 14%; width: 28%; height: 8%; }
+  .hs-facebook { top: 85%; left: 67%; width: 9%; height: 9%; }
+  .hs-tiktok { top: 85%; left: 82%; width: 9%; height: 9%; }
+
+  .tiktok-section { padding: 28px 16px; text-align: center; }
+  .tiktok-link { display: inline-flex; align-items: center; gap: 10px; font-family: Georgia, serif; font-size: 1.1rem; color: #c9a227; text-decoration: none; border: 1px solid #6b4f1a; border-radius: 8px; padding: 14px 24px; background: rgba(184,134,11,0.07); transition: background 0.2s, border-color 0.2s; }
+  .tiktok-link:hover { background: rgba(184,134,11,0.15); border-color: #c9a227; }
+
+  .bio-section { padding: 28px 24px 24px; max-width: 600px; margin: 0 auto; }
+  .bio-section p { font-family: Georgia, serif; font-size: 1rem; line-height: 1.75; color: #c9a227; text-align: center; }
+
+  .photo-stack { display: flex; flex-direction: column; max-width: 600px; margin: 0 auto; gap: 34px; padding: 22px 14px 42px; }
+  .photo-item { position: relative; display: flex; flex-direction: column; background: linear-gradient(180deg, rgba(40,30,15,0.94), rgba(13,10,7,0.96)); border: 1px solid rgba(201,162,39,0.35); border-radius: 14px; overflow: hidden; box-shadow: 0 14px 34px rgba(0,0,0,0.38); }
+  .photo-label { font-family: Georgia, serif; font-size: 1.35rem; color: #f0cf63; text-align: center; padding: 20px 18px 10px; font-weight: bold; }
+  .price { align-self: center; margin: 0 auto 16px; padding: 7px 16px; border: 1px solid rgba(201,162,39,0.45); border-radius: 999px; color: #f0cf63; font-family: Georgia, serif; font-weight: bold; background: rgba(184,134,11,0.08); }
+  .photo-stack img {
+    width: 100%;
+    display: block;
+    max-height: 760px;
+    object-fit: contain;
+    background: #0d0a07;
+  }
+  .description { font-family: Georgia, serif; color: #dccb98; line-height: 1.65; padding: 18px 20px 12px; text-align: center; font-size: 1rem; }
+  .paypal-wrap { text-align: center; padding: 12px 16px 26px; min-height: 72px; }
+  .sold-badge { position: absolute; top: 18px; right: -42px; transform: rotate(35deg); background: #c9a227; color: #0d0a07; font-family: Georgia, serif; font-weight: bold; letter-spacing: 1px; padding: 8px 48px; box-shadow: 0 6px 14px rgba(0,0,0,0.35); z-index: 2; }
+
+  .contact-section { max-width: 600px; margin: 0 auto; padding: 34px 20px 44px; text-align: center; border-top: 1px solid #2a1f0e; }
+  .contact-section h2 { color: #f0cf63; font-family: Georgia, serif; margin-bottom: 14px; }
+  .contact-section p, .contact-section a { color: #c9a227; font-family: Georgia, serif; line-height: 1.8; }
+  .contact-section a { text-decoration: none; }
+
+  .back-top { position: fixed; right: 18px; bottom: 18px; width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; background: rgba(201,162,39,0.95); color: #0d0a07; text-decoration: none; font-weight: bold; box-shadow: 0 8px 22px rgba(0,0,0,0.35); z-index: 5; }
+
+  @media (max-width: 520px) {
+    .photo-stack { padding-left: 10px; padding-right: 10px; }
+    .photo-label { font-size: 1.15rem; }
+    .description { font-size: 0.96rem; }
+  }
+
+  .paypal-button { display: inline-block; font-family: Georgia, serif; font-weight: bold; font-size: 1rem; color: #0d0a07; text-decoration: none; background: #f0cf63; border: 1px solid #c9a227; border-radius: 999px; padding: 12px 28px; box-shadow: 0 6px 16px rgba(0,0,0,0.28); transition: transform 0.15s ease, background 0.15s ease; }
+  .paypal-button:hover { background: #ffd86b; transform: translateY(-1px); }
+
+  /* B4 Lighting black-and-gold workshop storefront */
+  :root { --gold:#ffd66a; --gold-deep:#b5770b; --cream:#fff1c8; }
+  body { background: radial-gradient(ellipse at top,#382309 0%,#100d0b 52%,#080808 100%); color:var(--cream); font-family:Georgia,"Times New Roman",serif; }
+  .hero { position:relative; min-height:94vh; display:flex; align-items:center; justify-content:center; padding:28px 18px; overflow:hidden; isolation:isolate; background:#100a08; }
+  .hero::before { content:"";position:absolute;inset:0;z-index:-2;background:linear-gradient(180deg,rgba(5,5,6,.76) 0%,rgba(9,6,5,.40) 47%,rgba(4,3,3,.94) 100%), linear-gradient(#100a08,#100a08); }
+  .hero::after { content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse at center,transparent 30%,rgba(0,0,0,.75) 100%); }
+  .hero-frame { width:min(1120px,100%); padding:clamp(26px,5vw,66px) clamp(18px,4vw,55px) 35px; text-align:center; border:3px solid #dd9b21; outline:1px solid #fff2ac; outline-offset:-10px; box-shadow:0 0 0 6px #090706,0 0 38px #bd6a08a6,inset 0 0 42px #000; background:linear-gradient(135deg,#080706e8,#201305b5 50%,#060505e8);position:relative; }
+  .hero-frame::before,.hero-frame::after {content:"✦";position:absolute;color:#fff0a4;background:linear-gradient(145deg,#ffe69b,#be7b08);border:2px solid #593300;width:32px;height:32px;display:grid;place-items:center;box-shadow:0 0 12px #f5ad31;font-size:20px;top:-6px;}
+  .hero-frame::before{left:-6px}.hero-frame::after{right:-6px}
+  .eyebrow { color:#f5cd69;letter-spacing:.3em;text-transform:uppercase;font:700 clamp(.67rem,1.3vw,.87rem) Arial,sans-serif;margin-bottom:14px; }
+  .brand-lockup {display:flex;align-items:center;justify-content:center;gap:clamp(10px,3vw,36px);margin:0 auto 15px;max-width:1000px}
+  .brand-mascot {flex:0 0 clamp(80px,17vw,177px);width:clamp(80px,17vw,177px);filter:drop-shadow(0 0 13px #f6bb40aa)}
+  .brand-words {min-width:0;text-align:left}
+  .brand-main {font-size:clamp(2.7rem,9.4vw,7.8rem);letter-spacing:.015em;line-height:.95;text-transform:uppercase;font-weight:900;color:#fff0b3;text-shadow:0 2px 0 #773908,0 4px 0 #4e2507,0 7px 12px #000,0 0 24px #b76b17; }
+  .brand-sub {font-size:clamp(1.05rem,3.3vw,2.9rem);font-style:italic;color:#f7d979;text-align:right;text-shadow:0 2px 8px black}
+  .hero-rule {height:3px;max-width:780px;margin:20px auto;background:linear-gradient(90deg,transparent,#f8cc58,#fff5c3,#f8cc58,transparent);box-shadow:0 0 13px #f6a525}
+  .hero h1 {font-size:clamp(1.4rem,3.5vw,2.9rem);text-transform:uppercase;letter-spacing:.09em;color:#fff5d4;text-shadow:0 2px 6px #000;margin:0 0 14px}
+  .hero-tagline {color:#efc972;font-size:clamp(1.2rem,2.6vw,2rem);font-style:italic;margin-bottom:18px}
+  .hero-copy {max-width:660px;margin:0 auto 26px;color:#f6ebd9;font:clamp(.95rem,1.5vw,1.14rem)/1.6 Arial,sans-serif}
+  .hero-actions {display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-bottom:20px}
+  .hero-btn {display:inline-block;padding:13px 25px;text-decoration:none;text-transform:uppercase;letter-spacing:.08em;font:bold .92rem Arial,sans-serif;border:2px solid #eab34d;transition:transform .2s,box-shadow .2s}
+  .hero-btn:hover {transform:translateY(-3px);box-shadow:0 0 22px #ebb34f80}
+  .hero-btn.primary {color:#170e05;background:linear-gradient(#fff0a2,#e6a72a 54%,#ae650a)}
+  .hero-btn.secondary {color:#ffe6a3;background:#070707c9}
+  .hero-loc {font: .85rem/1.6 Arial,sans-serif;color:#f4d8a2;letter-spacing:.04em}
+  .hero-loc a {color:#ffe4a0}
+  .section-heading {text-align:center;margin:40px auto 0;padding:0 18px;font-size:clamp(1.6rem,3vw,2.6rem);color:#ffe5a1;text-shadow:0 2px 10px #a96727;text-transform:uppercase;letter-spacing:.12em}
+  .bio-section {max-width:820px;margin:20px auto;padding:24px 30px;border:1px solid #9c6819;background:linear-gradient(160deg,#211608,#0b0908);box-shadow:0 0 19px #000}
+  .bio-section p {color:#e3d0aa;text-align:left}
+  .photo-stack {max-width:1200px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:22px;padding:30px 18px 60px}
+  .photo-item {border:2px solid #996319;border-radius:0;background:linear-gradient(145deg,#241809,#070707);box-shadow:0 0 0 1px #f7d18255,0 14px 24px #0008}
+  .photo-label {color:#ffe1a1;text-transform:uppercase;letter-spacing:.06em;text-shadow:0 2px 8px #a26214;font-size:1.35rem}
+  .price {border-radius:5px;background:linear-gradient(#ffeb9b,#cd8615);color:#1c1005;font-family:Georgia,serif;font-size:1.25rem;border:2px solid #ffe19a}
+  .description {text-align:left;color:#e6d8be}
+  .paypal-button {border-radius:4px;background:linear-gradient(#ffe39a,#d99517)}
+  .tiktok-section {padding:26px 14px 8px}
+  .tiktok-link {border-radius:3px;background:#211609;color:#ffe19a;border-color:#b88626}
+  .contact-section {max-width:900px;border-top:2px solid #bb861f}
+  @media(max-width:580px) {.hero {min-height:88vh;padding:14px 11px}.hero-frame{padding:34px 13px 24px}.brand-lockup{gap:8px}.brand-mascot{flex-basis:77px;width:77px}.brand-main{font-size:clamp(2.2rem,11vw,4rem)}.brand-sub{font-size:clamp(.98rem,4vw,1.5rem)}.hero-btn{width:100%}.hero h1{font-size:1.36rem}.bio-section{margin:16px 10px;padding:22px 16px}}
+
+
+  /* Approved homepage artwork: show exact composite when its original image is uploaded. */
+  .hero-approved {display:none;width:100%;height:auto;object-fit:contain;object-position:center;position:relative;z-index:1;}
+  .hero.has-approved {display:block;width:100%;aspect-ratio:1672 / 941;min-height:0;padding:0;background:#080808;}
+  .hero.has-approved::before,.hero.has-approved::after {display:none;}
+  .hero.has-approved .hero-frame {display:none;}
+  .hero.has-approved .hero-approved {display:block;width:100%;height:100%;object-fit:contain;}
+  .hero-approved-links {display:none;position:absolute;inset:0;z-index:2;pointer-events:none;}
+  .hero.has-approved .hero-approved-links {display:block;}
+  .hero-approved-links a {position:absolute;display:block;pointer-events:auto;}
+  .hero-approved-links a:focus-visible {outline:3px solid #fff2a2;outline-offset:3px;}
+  .hero-approved-links .nav-home {left:11%;top:1%;width:13%;height:7%;}
+  .hero-approved-links .nav-shop {left:26%;top:1%;width:12%;height:7%;}
+  .hero-approved-links .nav-featured {left:40%;top:1%;width:19%;height:7%;}
+  .hero-approved-links .nav-about {left:62%;top:1%;width:11%;height:7%;}
+  .hero-approved-links .nav-contact {left:75%;top:1%;width:12%;height:7%;}
+  .hero-approved-links .cta-shop {left:18%;top:79%;width:20%;height:9%;}
+  .hero-approved-links .cta-featured {left:39%;top:79%;width:22%;height:9%;}
+  .hero-approved-links .cta-contact {left:63%;top:79%;width:20%;height:9%;}
+  @media(max-width:580px){.hero.has-approved{min-height:0;padding:0;}}
+
+  /* Larger two-column lamp gallery; final showcase photo spans full width. */
+  .photo-stack {
+    max-width: 1400px;
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    padding: 24px 16px 46px;
+    align-items: stretch;
+  }
+  .photo-stack > .photo-item {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+  }
+  .photo-stack > .photo-item:not(:last-child) > img {
+    display: block;
+    width: min(100%, 420px);
+    height: 420px;
+    max-width: 420px;
+    max-height: 420px;
+    margin: 0 auto;
+    object-fit: contain;
+    flex-shrink: 0;
+  }
+  .photo-stack .lamp-art,
+  .photo-stack .lamp-placeholder {
+    position: relative;
+    display: grid;
+    place-items: center;
+    width: min(100%, 420px);
+    max-width: 420px;
+    aspect-ratio: 3 / 4; /* each sprite tile is 360×480; preserve photo proportions */
+    margin: 0 auto;
+    flex-shrink: 0;
+    background-color: #1a120b;
+    color: #e7c47b;
+    text-align: center;
+    border: 1px solid #5f411e;
+    font: italic .95rem Georgia, serif;
+  }
+  .photo-stack .lamp-art .awaiting-photo,
+  .photo-stack .lamp-placeholder span { padding: 14px; }
+  .new-lamp-photos-ready .photo-stack .lamp-art {
+    background-image: url("b4-new-lamps.avif?v=20261110-2");
+    background-size: 400% 200%;
+    background-position: var(--sx) var(--sy);
+    background-repeat: no-repeat;
+  }
+  .new-lamp-photos-ready .lamp-art .awaiting-photo { display: none; }
+  .photo-stack .photo-label {
+    font-size: 1.12rem;
+    min-height: 2.3em;
+    display: grid;
+    place-items: center;
+    padding: 11px 12px 5px;
+  }
+  .photo-stack .price { font-size: 1.08rem; margin-bottom: 10px; }
+  .photo-stack .description {
+    font-size: .93rem;
+    line-height: 1.47;
+    padding: 10px 14px 7px;
+  }
+  .photo-stack .paypal-wrap { margin-top: auto; padding: 11px 12px 18px; }
+  .photo-stack .lamp-contact { text-align: center; margin-top: auto; padding: 11px 12px 18px; }
+  .photo-stack .lamp-contact a { color: #f0cf63; text-decoration: underline; }
+  .photo-stack > .photo-item:last-child { grid-column: 1 / -1; }
+  .photo-stack > .photo-item:last-child > img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    max-height: none;
+    margin: 0 auto;
+    object-fit: contain;
+  }
+  @media (max-width: 900px) {
+    .photo-stack {
+      grid-template-columns: 1fr;
+      max-width: 700px;
+      margin: 0 auto;
+      gap: 16px;
+      padding: 18px 12px 38px;
+    }
+    .photo-stack > .photo-item:last-child { grid-column: auto; }
+    .photo-stack > .photo-item:not(:last-child) > img {
+      width: min(100%, 360px);
+      height: 360px;
+      max-width: 360px;
+      max-height: 360px;
+    }
+    .photo-stack .lamp-art,
+    .photo-stack .lamp-placeholder {
+      width: min(100%, 360px);
+      max-width: 360px;
+    }
+  }
+
+</style>
+<style>.site-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;padding:16px 10px;background:#100a08;border-bottom:1px solid #b88626}.site-nav a{color:#ffe19a;text-decoration:none;padding:10px 16px;font:bold 1rem Georgia,serif;border:1px solid transparent}.site-nav a:hover,.site-nav a[aria-current="page"]{border-color:#b88626;background:#382309}.site-footer{text-align:center;padding:24px;color:#e3d0aa}.photo-stack:not(.showcase-grid)>.photo-item:last-child{grid-column:auto}.photo-stack:not(.showcase-grid)>.photo-item:last-child>img{width:min(100%,420px);height:420px;object-fit:contain;margin:auto}.bio-section p+p{margin-top:1em}</style></head><body id="top"><nav class="site-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="shop.html" aria-current="page">Shop</a><a href="featured.html">Featured Lamps</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav><main><h1 class="section-heading">The B4 Lighting Collection</h1><div class="photo-stack"><div class="photo-item">
+<div class="photo-label">The Lineman</div>
+<div class="price">$175</div>
+<img alt="The Lineman" src="IMG_9389.jpeg"/>
+<p class="description">The Lineman is handcrafted by incorporating a vintage copper isolator with 1/2” industrial pipe, creating a piece that pays tribute to old electrical utility hardware and industrial craftsmanship. It uses a standard E26 socket with a 7 watt 2700K soft white gold-dipped bulb, surrounded by a glass bowl for a warm, finished look. The base is oak with epoxy applied to the top, highlighting the natural wood grain while protecting the surface. A traditional dual 3-prong black outlet with a matching matte finish cover adds everyday function to the piece. The back of the outlet box features a rotating knob to turn the light on and off. It is finished with a black grounded 3-prong cord and rubber feet on the bottom. Every B4 Lighting lamp is individually handcrafted, making each one a unique piece of functional art. The lamp features upgraded 14-gauge grounded power wiring.</p>
+<div class="paypal-wrap"><a class="paypal-button" href="https://www.paypal.com/ncp/payment/7N36L8C6R3GAQ" rel="noopener" target="_blank">Buy Now with PayPal</a></div>
+</div><div class="photo-item">
+<div class="photo-label">The Caretaker</div>
+<div class="price">$125</div>
+<img alt="The Caretaker" src="IMG_9392.jpeg"/>
+<p class="description">The Caretaker is handcrafted from 1/2” industrial pipe finished in a durable silver coating, giving it a clean industrial appearance. Its adjustable pipe arms can be repositioned to create different poses, making each display uniquely its own. A white rocker switch and grounded 3-prong outlet with a matching faceplate form the centerpiece of the design, blending everyday function with artistic creativity. Topping the lamp is a clear glass globe that surrounds a warm amber 2200K LED bulb, producing a soft, inviting glow. The lamp is mounted on a stained solid pine base that highlights the natural wood grain while providing a warm contrast to the industrial metalwork. A 14-gauge grounded 3-prong power cord, rubber feet for furniture protection, and quality craftsmanship complete the piece. Every B4 Lighting lamp is individually handcrafted, making each one a one-of-a-kind piece of functional art.</p>
+<div class="paypal-wrap"><a class="paypal-button" href="https://www.paypal.com/ncp/payment/UG3T98TAMJKZG" rel="noopener" target="_blank">Buy Now with PayPal</a></div>
+</div><div class="photo-item">
+<div class="photo-label">The Foundry</div>
+<div class="price">$145</div>
+<img alt="The Foundry" src="IMG_9399.jpeg"/>
+<p class="description">The Foundry is a handcrafted statement piece built on a wenge hardwood base that has been epoxied and then routered to leave a clean bare-wood and epoxy look. Victorian-style corner feet give the base a finished, elevated appearance. The lamp includes a gray dual 3-prong outlet that also houses a 30 watt, 3-port USB charger, adding everyday function to the artistic design. A rocker switch sits on top of the outlet box. The 1/2” pipework is a combination of black painted and natural pewter-toned pipe, creating an industrial contrast against the rich wood base. The shade has a black exterior with a white interior and is paired with an amber round 4 watt 2200K Edison-style bulb. A black grounded 3-prong cord completes the piece. Every B4 Lighting lamp is individually handcrafted, making each one a unique piece of functional art. The lamp features upgraded 14-gauge grounded power wiring.</p>
+<div class="paypal-wrap"><a class="paypal-button" href="https://www.paypal.com/ncp/payment/35SB2VRTJ9LS6" rel="noopener" target="_blank">Buy Now with PayPal</a></div>
+</div><div class="photo-item"><div class="photo-label">The Switchman</div><div class="price">$175 — Made to Order</div><img alt="The Switchman" src="IMG_9407.jpeg"/><p class="description">The Switchman is handcrafted from polished steel and silver-painted 1/2" industrial pipe. Twin chrome E26 sockets use smoky round 2200K LED Edison bulbs. The silver outlet includes USB-A and USB-C ports, and a rotary switch mounted on the back of the outlet box controls the lights. The torch-burned pine base is sealed beneath a high-gloss epoxy finish. Runner feet and a black grounded 3-prong cord complete the design. Every B4 Lighting lamp is individually handcrafted, making each one a unique piece of functional art. <strong>Made to order:</strong> each new Switchman is built after purchase. Please allow additional time for construction and local delivery.</p><div class="paypal-wrap"><a class="paypal-button" href="https://www.paypal.com/ncp/payment/Q7FBYWWA7FWQ4" rel="noopener" target="_blank">Order with PayPal</a></div></div><div class="photo-item">
+<div class="photo-label">Midnight Sentinels</div>
+<div class="price">$65 each / $120 pair</div>
+<img alt="Midnight Sentinels" src="IMG_9387.jpeg"/>
+<p class="description">Midnight Sentinels is a matching pair of handcrafted lamps made from 1/2” industrial pipe and fittings. Each lamp uses an E26 socket with a black-tipped 5000K bulb, creating a bold, modern glow against the dark industrial design. The arms move to create a unique look, allowing the pair to be posed and displayed in different ways. Each lamp includes a standard on/off paddle rocker switch with a matching cover plate. The bases are pine with black-tinted epoxy applied over the top, and small rubber feet are installed on the bottom to protect furniture and keep each piece stable. Every B4 Lighting lamp is individually handcrafted, making each one a unique piece of functional art.</p>
+<div class="paypal-wrap"><a class="paypal-button" href="https://www.paypal.com/ncp/payment/NS78LD383TABN" rel="noopener" target="_blank">Buy Now with PayPal</a></div>
+</div><div class="photo-item">
+<div class="photo-label">Cherry Embers</div>
+<div class="price">$65 each / $120 pair</div>
+<img alt="Cherry Embers" src="IMG_9388.jpeg"/>
+<p class="description">Cherry Embers is a handcrafted pair of lamps made using 1/2” black painted industrial pipe with dark chrome E26 hanging sockets and warm white 2200K LED bulbs. The twisted black fabric cords hang naturally from the pipe design, giving each lamp a clean industrial look with a warm, inviting glow. The pair sits on pine wood bases finished with cherry-tinted epoxy applied to the top, creating a rich contrast between the wood, pipe, and cord. Rubber feet on the bottom help protect furniture and keep the lamps stable. Every B4 Lighting lamp is individually handcrafted, making each one a unique piece of functional art.</p>
+<div class="paypal-wrap"><a class="paypal-button" href="https://www.paypal.com/ncp/payment/8B727TWM37CCU" rel="noopener" target="_blank">Buy Now with PayPal</a></div>
+</div><div class="photo-item">
+<div class="photo-label">Twin Beacons</div>
+<div class="price">$95</div>
+<img alt="Twin Beacons" src="IMG_9393.jpeg"/>
+<p class="description">Twin Beacons is handcrafted from 1/2” black painted industrial pipe and fittings, creating a clean industrial design with two matching lights. Each lamp is mounted on a wood base with a routed edge, adding a finished handcrafted detail to the design. The pair is built with warm Edison-style lighting and simple industrial hardware, giving the lamps a balanced mix of rustic wood and painted metal. Rubber feet on the bottom help protect furniture and keep each lamp stable. Every B4 Lighting lamp is individually handcrafted, making each one a unique piece of functional art.</p>
+<div class="paypal-wrap"><a class="paypal-button" href="https://www.paypal.com/ncp/payment/DAGHEU69SE284" rel="noopener" target="_blank">Buy Now with PayPal</a></div>
+</div><div class="photo-item">
+<div class="photo-label">Twin Forge</div>
+<div class="price">$95</div>
+<img alt="Twin Forge" src="IMG_9401.jpeg"/>
+<p class="description">Twin Forge is built on the same style of handcrafted base as The Foundry, giving it a strong industrial foundation and a polished wood-and-epoxy look. This version uses rubber feet on the bottom for stability and surface protection. The lamp features mixed galvanized and black 1/2” pipe, chrome E26 sockets, and wire-design shades. The black twisted fabric cord pairs with a black paddle switch and matching gloss cover. Two 7 watt black-tipped 3000K LED bulbs provide a warm, modern glow. Every B4 Lighting lamp is individually handcrafted, making each one a unique piece of functional art.</p>
+<div class="paypal-wrap"><a class="paypal-button" href="https://www.paypal.com/ncp/payment/P9E3Q6C3MCYTW" rel="noopener" target="_blank">Buy Now with PayPal</a></div>
+</div><div class="photo-item">
+<div class="photo-label">Twin Elegance</div>
+<div class="price">$95</div>
+<img alt="Twin Elegance" src="IMG_9405.jpeg"/>
+<p class="description">Twin Elegance is handcrafted from 1/2" black painted industrial pipe with repurposed vintage glass shades. Twin E26 sockets use warm 2200K spiral LED Edison bulbs. The cherry-tinted pine base is sealed beneath a high-gloss epoxy finish. A galvanized steel switch box with a black toggle switch, black woven fabric cord, and rubber feet complete the design. Every B4 Lighting lamp is individually handcrafted, making each one a unique piece of functional art.</p>
+<div class="paypal-wrap"><a class="paypal-button" href="https://www.paypal.com/ncp/payment/SCJBDLCMNFS82" rel="noopener" target="_blank">Buy Now with PayPal</a></div>
+</div><div class="photo-item">
+<div class="photo-label">The Gatekeepers</div>
+<div class="price">$65 each / $120 pair</div>
+<img alt="The Gatekeepers" src="IMG_9408.jpeg"/>
+<p class="description">The Gatekeepers are a handcrafted matching pair built on zebrawood bases sealed beneath a high-gloss epoxy finish and carefully routed to expose the raw hardwood edges. Black painted industrial pipe, matte black shades, E26 sockets with 6W 2700K tubular LED Edison bulbs, black woven cords with inline rocker switches, and rubber feet complete the design.</p>
+<div class="paypal-wrap"><a class="paypal-button" href="https://www.paypal.com/ncp/payment/VK96HDK9BFV98" rel="noopener" target="_blank">Buy Now with PayPal</a></div>
+</div><div class="photo-item">
+<div class="photo-label">Twin Eclipse</div>
+<div class="price">$65 each / $120 pair</div>
+<img alt="Twin Eclipse" src="IMG_9409.jpeg"/><p class="description">Twin Eclipse is a handcrafted matching pair built from black painted industrial pipe with dark chrome E26 sockets, black twisted fabric cords with inline dimmers, and 6W 2700K tubular LED Edison bulbs. The cheetah wood bases are sealed beneath a high-gloss epoxy finish before being carefully routed to expose the raw hardwood edges. Rubber feet provide a stable foundation. Every B4 Lighting lamp is individually handcrafted, making each one a unique piece of functional art.</p><div class="paypal-wrap"><a class="paypal-button" href="https://www.paypal.com/ncp/payment/HSSBEAEHEFBXU" rel="noopener" target="_blank">Buy Now with PayPal</a></div></div><div class="photo-item">
+<div class="photo-label">Around the World</div>
+<div class="price">$65</div>
+<img alt="Around the World" src="IMG_9386.jpeg"/>
+<p class="description">Around the World is handcrafted from a repurposed candle holder found at a second-hand store, giving the piece its globe-inspired character and vintage charm. It sits on a pine wood slab base with epoxy resin applied to the top, adding depth and protection while highlighting the natural wood grain. The lamp uses an E26 socket with a warm LED Edison bulb and a brown fabric cord with a black inline on/off switch. Every B4 Lighting lamp is individually handcrafted, making each one a unique piece of functional art.</p>
+<div class="paypal-wrap"><a class="paypal-button" href="https://www.paypal.com/ncp/payment/58Q8CQGUFL8DN" rel="noopener" target="_blank">Buy Now with PayPal</a></div>
+</div><div class="photo-item">
+<div class="photo-label">The Hanger</div>
+<div class="price">$65</div>
+<img alt="The Hanger" src="IMG_9390.jpeg"/>
+<p class="description">The Hanger is handcrafted using 1/2” black painted industrial pipe and fittings, creating a clean, minimalist design with a suspended hanging socket. It features a black E26 socket paired with a warm white 2700K smoky round Edison-style LED bulb for a soft, inviting glow. The twisted black fabric cord hangs naturally from the top of the frame, giving the lamp its distinctive appearance. The base is made from solid oak with stain applied to enhance the natural grain. A black inline on/off switch and black fabric cord complete the design, while rubber feet on the bottom help protect furniture and keep the lamp stable. Every B4 Lighting lamp is individually handcrafted, making each one a unique piece of functional art.</p>
+<div class="paypal-wrap"><a class="paypal-button" href="https://www.paypal.com/ncp/payment/E3F32RWLUJ4Q8" rel="noopener" target="_blank">Buy Now with PayPal</a></div>
+</div><div class="photo-item">
+<div class="photo-label">The Lockout</div>
+<div class="price">$165</div>
+<img alt="The Lockout" src="IMG_9391.jpeg"/>
+<p class="description">The Lockout is built around a repurposed front 4x4 hub from a Ford one-ton truck, giving the lamp a strong automotive identity and a mechanical centerpiece that can rotate when spun. The lamp is mounted on a repurposed floor lamp base and uses a 7 watt warm LED bulb for a soft glow. A white cord with an inline rocker switch keeps the design simple and functional. The bottom is finished with one piece of felt to help protect surfaces. Every B4 Lighting lamp is individually handcrafted, making each one a unique piece of functional art.</p>
+<div class="paypal-wrap"><a class="paypal-button" href="https://www.paypal.com/ncp/payment/G5YXBN7WNK3ZA" rel="noopener" target="_blank">Buy Now with PayPal</a></div>
+</div><div class="photo-item">
+<div class="photo-label">The Ember Cage</div>
+<div class="price">$65</div>
+<img alt="The Ember Cage" src="IMG_9397.jpeg"/>
+<p class="description">The Ember Cage began as a second-hand decorative light that originally used a battery-operated fairy light bulb. It was converted to an E12 socket and fitted with a 3 watt 2200K antique-style round LED bulb, creating a warm ember-like glow inside the cage. The cage was repainted black from its original gold finish, giving it a stronger industrial look. The base is pine that has been torch-burned and finished with epoxy applied over the top. A black cord with an inline rocker switch and rubber feet on the bottom complete the piece. Every B4 Lighting lamp is individually handcrafted, making each one a unique piece of functional art.</p>
+<div class="paypal-wrap"><a class="paypal-button" href="https://www.paypal.com/ncp/payment/3HLV32EATRH3G" rel="noopener" target="_blank">Buy Now with PayPal</a></div>
+</div><div class="photo-item">
+<div class="photo-label">The Hive</div>
+<div class="price">$95</div>
+<img alt="The Hive" src="IMG_9398.jpeg"/>
+<p class="description">The Hive is handcrafted with a pine wood base that has been torch-burned and finished with epoxy for a warm rustic surface. The lamp uses painted silver 1/2” pipe and an old honey jar as the shade, giving the piece its distinctive character and name. It is fitted with an E12 socket and a 4 watt 2200K LED Edison bulb, producing a soft amber glow through the glass. Every B4 Lighting lamp is individually handcrafted, making each one a unique piece of functional art.</p>
+<div class="paypal-wrap"><a class="paypal-button" href="https://www.paypal.com/ncp/payment/JSNQ2XXU3BADN" rel="noopener" target="_blank">Buy Now with PayPal</a></div>
+</div><div class="photo-item">
+  
+  <div class="photo-label">The Hangover</div>
+  <div class="price">$145</div>
+  <div class="lamp-art" role="img" aria-label="Photograph of The Hangover" style="--sx:0.000%;--sy:0%"><span class="awaiting-photo">Photograph loading</span></div>
+  <p class="description">A handcrafted industrial lamp built from silver-finished pipe and fittings with a hanging hammered-glass shade for a distinctive textured look. The design combines practical function with clean industrial styling, featuring a wood base, integrated switch, and built-in outlet box for added usefulness.</p>
+  <p class="lamp-contact"><a href="mailto:sales@b4lighting.com?subject=Inquiry%20about%20The%20Hangover">Ask about this lamp</a></p>
+</div>
+<div class="photo-item">
+  
+  <div class="photo-label">Iris</div>
+  <div class="price">$65</div>
+  <div class="lamp-art" role="img" aria-label="Photograph of Iris" style="--sx:33.333%;--sy:0%"><span class="awaiting-photo">Photograph loading</span></div>
+  <p class="description">Iris features a clear glass globe cradled in a dramatic black metal frame that opens like petals around the bulb, giving the lamp its floral-inspired character. The open design allows the warm glow of the bulb to stand out while creating a sculptural look even when the lamp is off.</p>
+  <p class="lamp-contact"><a href="mailto:sales@b4lighting.com?subject=Inquiry%20about%20Iris">Ask about this lamp</a></p>
+</div>
+<div class="photo-item">
+  
+  <div class="photo-label">Golden Blossom</div>
+  <div class="price">$95</div>
+  <div class="lamp-art" role="img" aria-label="Photograph of Golden Blossom" style="--sx:100.000%;--sy:0%"><span class="awaiting-photo">Photograph loading</span></div>
+  <p class="description">Golden Blossom brings a vintage feel to the collection with its frosted floral-style shade, gold-finished stem, and distressed black-and-gold base. A built-in outlet with USB charging adds modern practicality while preserving its warm decorative character.</p>
+  <p class="lamp-contact"><a href="mailto:sales@b4lighting.com?subject=Inquiry%20about%20Golden%20Blossom">Ask about this lamp</a></p>
+</div>
+<div class="photo-item">
+  
+  <div class="photo-label">Edison Cage</div>
+  <div class="price">$65</div>
+  <div class="lamp-art" role="img" aria-label="Photograph of Edison Cage" style="--sx:33.333%;--sy:100%"><span class="awaiting-photo">Photograph loading</span></div>
+  <p class="description">Edison Cage features a hanging cage-style shade suspended from black industrial pipe over a wood base, giving the lamp a bold workshop-inspired look. The exposed bulb and aged cage details create a warm industrial feel.</p>
+  <p class="lamp-contact"><a href="mailto:sales@b4lighting.com?subject=Inquiry%20about%20Edison%20Cage">Ask about this lamp</a></p>
+</div>
+<div class="photo-item">
+  
+  <div class="photo-label">Workshop Guardian</div>
+  <div class="price">$95</div>
+  <div class="lamp-art" role="img" aria-label="Photograph of Workshop Guardian" style="--sx:66.667%;--sy:100%"><span class="awaiting-photo">Photograph loading</span></div>
+  <p class="description">Workshop Guardian is a playful industrial design inspired by a protective shop helper, built from black pipe and mounted on a wood base. Its distinctive head and paired light elements give it character while preserving the B4 Lighting style.</p>
+  <p class="lamp-contact"><a href="mailto:sales@b4lighting.com?subject=Inquiry%20about%20Workshop%20Guardian">Ask about this lamp</a></p>
+</div>
+<div class="photo-item">
+  
+  <div class="photo-label">The Airwave</div>
+  <div class="price">$165</div>
+  <div class="lamp-art" role="img" aria-label="Photograph of The Airwave" style="--sx:100.000%;--sy:100%"><span class="awaiting-photo">Photograph loading</span></div>
+  <p class="description">The Airwave began as a vintage Sonora AM radio and was reimagined into a lamp with Bluetooth functionality. Twin perforated metal shades rise above the original radio cabinet. The original volume knob has been repurposed for lighting on/off and dimming control.</p>
+  <p class="lamp-contact"><a href="mailto:sales@b4lighting.com?subject=Inquiry%20about%20The%20Airwave">Ask about this lamp</a></p>
+</div>
+<div class="photo-item">
+  <div class="photo-label">Constellation</div>
+  <div class="price">$55 each</div>
+  <div class="lamp-placeholder" role="img" aria-label="Constellation photograph pending"><span>Photograph coming soon</span></div>
+  <p class="description">A handcrafted B4 Lighting design. Additional photographs and construction details are being prepared for the gallery.</p>
+</div>
+<div class="photo-item">
+  <div class="photo-label">The Timing Master</div>
+  <div class="price">$145</div>
+  <div class="lamp-placeholder" role="img" aria-label="The Timing Master photograph pending"><span>Photograph coming soon</span></div>
+  <p class="description">Automotive inspiration becomes functional lighting: a moving timing chain and a composition of industrial pipe, gears, and fittings sit on a stained oak base. Two warm 2700K LED bulbs illuminate the piece, with rocker-switch control.</p>
+</div>
+<div class="photo-item">
+  <div class="photo-label">The Gilded Pair</div>
+  <div class="price">$180 pair</div>
+  <div class="lamp-placeholder" role="img" aria-label="The Gilded Pair photograph pending"><span>Photograph coming soon</span></div>
+  <p class="description">A matching pair of handcrafted B4 Lighting lamps. Photographs and individual construction details are being prepared for the gallery.</p>
+</div>
+</div></main><footer class="site-footer">B4 Lighting • Art That Works</footer><a aria-label="Back to top" class="back-top" href="#top">↑</a><script>
+(function () {
+  // Avoid repeated failed requests if an image filename is unavailable.
+  const alternates = [".jpeg", ".jpg", ".png", ".JPG", ".JPEG", ".PNG"];
+  document.querySelectorAll(".photo-stack img").forEach(function (img) {
+    const original = img.getAttribute("src");
+    if (!original) return;
+    const base = original.replace(/\.(jpe?g|png)$/i, "");
+    const candidates = [original].concat(alternates.map(ext => base + ext))
+      .filter((value, index, array) => array.indexOf(value) === index);
+    let nextIndex = 0;
+    img.addEventListener("error", function () {
+      nextIndex += 1;
+      if (nextIndex < candidates.length) {
+        img.src = candidates[nextIndex];
+      } else {
+        img.alt = img.alt + " — photo currently unavailable";
+        img.removeAttribute("src");
+      }
+    });
+  });
+})();
+</script>
+<script>
+(function(){
+  var photo = new Image();
+  photo.onload = function(){ document.body.classList.add('new-lamp-photos-ready'); };
+  photo.src = 'b4-new-lamps.avif?v=20261110-2';
+})();
+</script>
+</body></html>
