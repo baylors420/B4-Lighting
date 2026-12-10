@@ -67,7 +67,7 @@
   :root { --gold:#ffd66a; --gold-deep:#b5770b; --cream:#fff1c8; }
   body { background: radial-gradient(ellipse at top,#382309 0%,#100d0b 52%,#080808 100%); color:var(--cream); font-family:Georgia,"Times New Roman",serif; }
   .hero { position:relative; min-height:94vh; display:flex; align-items:center; justify-content:center; padding:28px 18px; overflow:hidden; isolation:isolate; background:#100a08; }
-  .hero::before { content:"";position:absolute;inset:0;z-index:-2;background:linear-gradient(180deg,rgba(5,5,6,.76) 0%,rgba(9,6,5,.40) 47%,rgba(4,3,3,.94) 100%), url("IMG_9400.jpeg") center 58%/cover no-repeat; }
+  .hero::before { content:"";position:absolute;inset:0;z-index:-2;background:linear-gradient(180deg,rgba(5,5,6,.76) 0%,rgba(9,6,5,.40) 47%,rgba(4,3,3,.94) 100%), linear-gradient(#100a08,#100a08); }
   .hero::after { content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse at center,transparent 30%,rgba(0,0,0,.75) 100%); }
   .hero-frame { width:min(1120px,100%); padding:clamp(26px,5vw,66px) clamp(18px,4vw,55px) 35px; text-align:center; border:3px solid #dd9b21; outline:1px solid #fff2ac; outline-offset:-10px; box-shadow:0 0 0 6px #090706,0 0 38px #bd6a08a6,inset 0 0 42px #000; background:linear-gradient(135deg,#080706e8,#201305b5 50%,#060505e8);position:relative; }
   .hero-frame::before,.hero-frame::after {content:"✦";position:absolute;color:#fff0a4;background:linear-gradient(145deg,#ffe69b,#be7b08);border:2px solid #593300;width:32px;height:32px;display:grid;place-items:center;box-shadow:0 0 12px #f5ad31;font-size:20px;top:-6px;}
@@ -228,8 +228,8 @@
 </style>
 </head>
 <body id="top">
-<header class="hero" aria-label="B4 Lighting welcome">
-  <img class="hero-approved" src="website.png" alt="Baylor's Custom Creations and B4 Lighting: handmade industrial lamps, in the backyard, with links to shop, featured lamps, and contact" onload="this.closest('.hero').classList.add('has-approved')" onerror="this.remove()">
+<header class="hero has-approved" aria-label="B4 Lighting welcome">
+  <img class="hero-approved" src="website.png" alt="Baylor's Custom Creations and B4 Lighting: handmade industrial lamps, in the backyard, with links to shop, featured lamps, and contact" fetchpriority="high" onerror="this.closest('.hero').classList.remove('has-approved');this.remove()">
   <nav class="hero-approved-links" aria-label="Homepage navigation">
     <a class="nav-home" href="#top" aria-label="Home"></a>
     <a class="nav-shop" href="#collection" aria-label="Shop collection"></a>
